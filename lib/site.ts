@@ -27,9 +27,9 @@ export const FEATURED_REVIEWS = [
 /** Opens the Google review box for the business. */
 export const GOOGLE_REVIEW_URL = 'https://g.page/r/Cbfi9D5Hobi8EBM/review'
 
+// Matches the opening hours on the Google Business Profile: every day, 8 AM to 10 PM.
 export const HOURS = [
-  { days: 'Monday to Saturday', time: '8:00 AM to 10:00 PM', schemaDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '08:00', closes: '22:00' },
-  { days: 'Sunday', time: '9:00 AM to 8:00 PM', schemaDays: ['Sunday'], opens: '09:00', closes: '20:00' },
+  { days: 'Monday to Sunday', time: '8:00 AM to 10:00 PM', schemaDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '22:00' },
 ] as const
 
 export const AREAS = [

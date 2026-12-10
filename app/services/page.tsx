@@ -15,7 +15,7 @@ const notes = [
   'Prices shown are labour starting rates for a standard unit.',
   'Spare parts and gas are charged separately and quoted to you before work starts.',
   'No hidden charges: the price you agree to is the price you pay.',
-  'All repairs carry a 90 day warranty.',
+  'All repairs carry a 15 day warranty.',
 ]
 
 export default function ServicesPage() {

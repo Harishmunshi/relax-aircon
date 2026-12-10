@@ -34,7 +34,7 @@ const faqs = [
   { q: 'Do you offer annual maintenance contracts for offices?', a: `Yes. AMC starts from ${priceOf('deep-freezer', 'AMC')} and the price depends on the number and type of units. Send your details and we will prepare a quote.` },
   { q: 'Can you handle many AC units at one site?', a: 'Yes. Tell us how many units and which brands, and we will plan the servicing schedule for the whole site.' },
   { q: 'Which brands do you service?', a: `${BRANDS.join(', ')} and other major brands, including inverter and central systems.` },
-  { q: 'What if a unit breaks down between services?', a: 'Call us. Emergency calls are taken 24/7 and repairs carry a 90 day warranty.' },
+  { q: 'What if a unit breaks down between services?', a: 'Call us. Emergency calls are taken 24/7 and repairs carry a 15 day warranty.' },
 ]
 
 const schema = [

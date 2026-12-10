@@ -37,7 +37,7 @@ export default function TermsPage() {
 
         <h2>Warranty</h2>
         <p>
-          Repairs carry a 90 day warranty covering the same fault on the same part we repaired. It does not
+          Repairs carry a 15 day warranty covering the same fault on the same part we repaired. It does not
           cover damage from power surges, physical damage, misuse, or repairs by anyone else after our visit.
           Manufacturer warranties on new parts apply as issued by the manufacturer.
         </p>

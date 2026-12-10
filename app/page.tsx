@@ -21,7 +21,7 @@ const steps = [
   { title: 'Tell us the problem', body: 'Call, WhatsApp or book online. Mention the brand and what the appliance is doing.' },
   { title: 'Get a time slot', body: 'We confirm a visit time by phone, usually the same day for repairs.' },
   { title: 'Inspection and price', body: 'The technician checks the unit and tells you the full cost before starting.' },
-  { title: 'Repair and warranty', body: 'Work is done on the spot where possible. All repairs carry a 90 day warranty.' },
+  { title: 'Repair and warranty', body: 'Work is done on the spot where possible. All repairs carry a 15 day warranty.' },
 ]
 
 export default function Home() {

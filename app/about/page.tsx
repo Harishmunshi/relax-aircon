@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 const promises = [
   ['Upfront pricing', 'You hear the full cost after inspection and before any work. No surprise add-ons.'],
   ['Verified technicians', 'Background-checked, trained professionals only.'],
-  ['90 day warranty', 'On all repairs. We stand behind our work.'],
+  ['15 day warranty', 'On all repairs. We stand behind our work.'],
   ['All major brands', `${BRANDS.slice(0, 6).join(', ')} and more.`],
 ] as const
 

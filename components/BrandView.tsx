@@ -17,7 +17,7 @@ export default function BrandView({ page }: { page: BrandPage }) {
     { q: `Do you repair ${brand} ACs in Vadodara?`, a: `Yes. We service, repair and install ${brand} split and window ACs at your home anywhere in Vadodara, including inverter models.` },
     { q: `How much does ${brand} AC service cost in Vadodara?`, a: `AC service starts from ${priceOf('ac', 'Service')} and repair from ${priceOf('ac', 'Repair')}. Parts and gas are quoted before work starts.` },
     { q: `My ${brand} AC shows an error code. What should I do?`, a: `Note the code or blinking pattern, switch the AC off if it keeps tripping, and call us. Error codes differ by model, so the technician checks the code against your unit.` },
-    { q: `Are you an authorised ${brand} service centre?`, a: `No. Relax Aircon is an independent service business. Repairs carry our own 90 day warranty. If your ${brand} AC is still under the manufacturer's warranty, check whether our work could affect it before we start.` },
+    { q: `Are you an authorised ${brand} service centre?`, a: `No. Relax Aircon is an independent service business. Repairs carry our own 15 day warranty. If your ${brand} AC is still under the manufacturer's warranty, check whether our work could affect it before we start.` },
   ]
   const schema = [
     {
@@ -59,7 +59,7 @@ export default function BrandView({ page }: { page: BrandPage }) {
             <p className="lead">{page.note}</p>
             <p className="muted">
               Call or book online. The technician checks your unit, tells you the full cost, and starts only after you agree.
-              All repairs carry a 90 day warranty.
+              All repairs carry a 15 day warranty.
             </p>
             <div className="btn-row" style={{ marginTop: 24 }}>
               <a href={`tel:${PHONE_TEL}`} className="btn btn-primary">Call {PHONE_DISPLAY}</a>

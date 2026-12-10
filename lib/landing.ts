@@ -1,5 +1,5 @@
 // Keyword landing pages. Each page targets one search intent ("ac gas filling vadodara", etc.).
-// Keep claims in line with lib/site.ts: same-day visits, under 2 hr emergency arrival, 90 day warranty,
+// Keep claims in line with lib/site.ts: same-day visits, under 2 hr emergency arrival, 15 day warranty,
 // price before work, all major brands.
 
 export type Faq = { q: string; a: string }
@@ -63,10 +63,10 @@ export const LANDING_PAGES: LandingPage[] = [
     label: 'AC repair',
     title: 'AC Repair in Vadodara, Same-Day, All Brands',
     description:
-      'Same-day AC repair in Vadodara from ₹350. Not cooling, water leaking, error codes, inverter PCB. Price before work, 90 day warranty.',
+      'Same-day AC repair in Vadodara from ₹350. Not cooling, water leaking, error codes, inverter PCB. Price before work, 15 day warranty.',
     h1: 'AC repair in Vadodara',
     intro:
-      'When your AC stops cooling in a Vadodara summer, you need it fixed today, not next week. Our technicians repair split, window, cassette and inverter ACs at your home, tell you the cost before starting, and back the repair with a 90 day warranty.',
+      'When your AC stops cooling in a Vadodara summer, you need it fixed today, not next week. Our technicians repair split, window, cassette and inverter ACs at your home, tell you the cost before starting, and back the repair with a 15 day warranty.',
     serviceName: 'AC repair',
     prices: [['AC repair (labour)', '₹350+'], ['Gas filling', '₹2,500+'], ['Central AC repair', '₹500+']],
     includesTitle: 'AC faults we fix',
@@ -79,12 +79,12 @@ export const LANDING_PAGES: LandingPage[] = [
       'Fan motor, noise and vibration problems',
     ],
     problemsTitle: 'How the repair works',
-    problems: ['We diagnose the fault at your home', 'You get the full price, parts included, before work starts', 'Most repairs are done on the spot', 'Repairs carry a 90 day warranty'],
+    problems: ['We diagnose the fault at your home', 'You get the full price, parts included, before work starts', 'Most repairs are done on the spot', 'Repairs carry a 15 day warranty'],
     faqs: [
       { q: 'Why is my AC running but not cooling?', a: 'The most common causes are a dirty filter or coil, low gas from a leak, or a faulty capacitor or sensor. A technician can usually find the cause in one visit.' },
       { q: 'Can you repair my AC today?', a: 'For most areas of Vadodara we can visit the same day. For urgent breakdowns, call us and we send the nearest technician, typically in under 2 hours.' },
       { q: 'Do you repair inverter ACs?', a: 'Yes, including inverter PCB and error code faults on all major brands.' },
-      { q: 'Is there a warranty on AC repair?', a: 'Yes, all our repairs carry a 90 day warranty.' },
+      { q: 'Is there a warranty on AC repair?', a: 'Yes, all our repairs carry a 15 day warranty.' },
     ],
     related: ['fast-ac-repair-vadodara', 'ac-gas-filling-vadodara', 'ac-service-vadodara', 'central-ac-service-vadodara', 'refrigerator-repair-vadodara', 'washing-machine-repair-vadodara'],
     guides: ['ac-not-cooling', 'ac-water-leaking', 'ac-service-cost-vadodara', 'ac-blowing-hot-air', 'ac-noise-when-starting'],
@@ -153,7 +153,7 @@ export const LANDING_PAGES: LandingPage[] = [
     label: 'Premium AC service',
     title: 'Premium AC Service in Vadodara, Same-Day',
     description:
-      'Premium AC service in Vadodara: verified technicians, price before work, same-day visits and a 90 day warranty. Call +91 70432 45355.',
+      'Premium AC service in Vadodara: verified technicians, price before work, same-day visits and a 15 day warranty on repairs. Call +91 70432 45355.',
     h1: 'Premium AC service in Vadodara',
     intro:
       'Premium does not have to mean overpriced. It means a background-checked technician who arrives when promised, explains the problem in plain words, quotes the full price before starting, and stands behind the work. That is how Relax Aircon has served Vadodara since 2020.',
@@ -164,7 +164,7 @@ export const LANDING_PAGES: LandingPage[] = [
       'Verified, trained technicians only',
       'Price confirmed before any work, no hidden charges',
       'Same-day visits across Vadodara',
-      '90 day warranty on all repairs',
+      '15 day warranty on all repairs',
       'Direct line to the owner, Azhar Munshi, on call or WhatsApp',
       'All major brands, including inverter and premium models',
     ],

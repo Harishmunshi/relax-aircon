@@ -61,7 +61,7 @@ export default function AreaView({ page }: { page: AreaPage }) {
             <p className="lead">
               Relax Aircon sends technicians to homes, shops and offices in {area} and across Vadodara. Call, WhatsApp
               or book online for AC service, repair, gas filling and installation. You get the price before work starts,
-              and all repairs carry a 90 day warranty.
+              and all repairs carry a 15 day warranty.
             </p>
             <div className="btn-row" style={{ marginTop: 24 }}>
               <a href={`tel:${PHONE_TEL}`} className="btn btn-primary">Call {PHONE_DISPLAY}</a>

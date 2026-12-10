@@ -1,7 +1,7 @@
 const points = [
   { mark: '1', title: 'Talk to the owner', body: 'Azhar Munshi takes your call' },
   { mark: '₹', title: 'Price before work', body: 'You approve the cost first' },
-  { mark: '90', title: '90 day warranty', body: 'On every repair' },
+  { mark: '15', title: '15 day warranty', body: 'On every repair' },
   { mark: '✓', title: 'Usually same day', body: 'Visits for most repairs' },
 ]
 

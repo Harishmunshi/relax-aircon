@@ -130,7 +130,7 @@ export const GUIDES: Guide[] = [
           'Ask for the full price, parts included, before the technician starts.',
           'Ask whether gas is really low. A pressure reading should be checked, not guessed.',
           'Ask for the old part back when something is replaced.',
-          'Get a warranty on the repair. Ours is 90 days on all repairs.',
+          'Get a warranty on the repair. Ours is 15 days on repairs.',
         ],
       },
     ],
