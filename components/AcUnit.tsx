@@ -1,11 +1,13 @@
 // Animated 3D AC unit shown in the homepage hero. Purely decorative.
+import TempCounter from '@/components/TempCounter'
+
 export default function AcUnit() {
   return (
     <div className="ac-stage" aria-hidden="true">
       <div className="ac-unit">
         <div className="ac-body">
           <div className="ac-screen">
-            <div className="ac-temp">18°C</div>
+            <TempCounter />
             <div className="ac-mode">Cooling</div>
           </div>
           <div className="ac-vents">
@@ -28,6 +30,11 @@ export default function AcUnit() {
             <div key={delay} className="ac-air-line" style={{ animationDelay: `${delay}s` }} />
           ))}
         </div>
+        <svg className="ac-wind" viewBox="0 0 400 110" aria-hidden="true">
+          <path d="M8 18 C 70 -2, 130 38, 200 18 S 330 0, 392 20" style={{ animationDelay: '0s' }} />
+          <path d="M20 52 C 90 32, 150 72, 215 52 S 330 36, 380 56" style={{ animationDelay: '0.7s' }} />
+          <path d="M36 86 C 100 68, 160 104, 225 86 S 320 72, 366 90" style={{ animationDelay: '1.4s' }} />
+        </svg>
       </div>
     </div>
   )

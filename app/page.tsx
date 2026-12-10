@@ -5,6 +5,7 @@ import ServicesPreview from '@/components/ServicesPreview'
 import { PHONE_DISPLAY, PHONE_TEL, whatsappLink } from '@/lib/site'
 import PopularServices from '@/components/PopularServices'
 import TrustStrip from '@/components/TrustStrip'
+import BrandsMarquee from '@/components/BrandsMarquee'
 import ReviewsStrip from '@/components/ReviewsStrip'
 import WorkPhotos from '@/components/WorkPhotos'
 import { HOME_GALLERY } from '@/lib/photos'
@@ -28,6 +29,7 @@ export default function Home() {
     <main>
       <Hero />
       <TrustStrip />
+      <BrandsMarquee />
 
       <section className="section" aria-labelledby="services-heading">
         <div className="wrap">

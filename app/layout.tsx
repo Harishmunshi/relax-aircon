@@ -4,6 +4,7 @@ import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
 import MobileContactBar from '@/components/MobileContactBar'
+import MotionInit from '@/components/MotionInit'
 import {
   SITE_URL, BUSINESS_NAME, OWNER, FOUNDED, PHONE_TEL, HOURS, AREAS, SERVICES, GOOGLE_PROFILE_URL,
 } from '@/lib/site'
@@ -68,6 +69,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a href="#main" className="skip-link">Skip to content</a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
         <Navbar />
+        <MotionInit />
         <div id="main">{children}</div>
         <MobileContactBar />
         <Footer />

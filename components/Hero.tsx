@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { PHONE_DISPLAY, PHONE_TEL, FOUNDED, priceOf } from '@/lib/site'
 import AcUnit from '@/components/AcUnit'
+import AcTilt from '@/components/AcTilt'
 
 const quickPrices: [string, string][] = [
   ['AC service', priceOf('ac', 'Service')],
@@ -14,6 +15,11 @@ const quickPrices: [string, string][] = [
 export default function Hero() {
   return (
     <section className="hero">
+      <div className="hero-fx" aria-hidden="true">
+        <span className="orb a" />
+        <span className="orb b" />
+        <i style={{ left: '6%', width: 5, height: 5, animationDuration: '11s', animationDelay: '0s' }} /><i style={{ left: '14%', width: 3, height: 3, animationDuration: '9s', animationDelay: '2.5s' }} /><i style={{ left: '22%', width: 6, height: 6, animationDuration: '13s', animationDelay: '5s' }} /><i style={{ left: '31%', width: 4, height: 4, animationDuration: '10s', animationDelay: '1.2s' }} /><i style={{ left: '40%', width: 3, height: 3, animationDuration: '8s', animationDelay: '3.8s' }} /><i style={{ left: '49%', width: 5, height: 5, animationDuration: '12s', animationDelay: '6.4s' }} /><i style={{ left: '58%', width: 4, height: 4, animationDuration: '9s', animationDelay: '0.8s' }} /><i style={{ left: '66%', width: 6, height: 6, animationDuration: '14s', animationDelay: '4.2s' }} /><i style={{ left: '74%', width: 3, height: 3, animationDuration: '10s', animationDelay: '7.1s' }} /><i style={{ left: '82%', width: 5, height: 5, animationDuration: '11s', animationDelay: '2s' }} /><i style={{ left: '90%', width: 4, height: 4, animationDuration: '9s', animationDelay: '5.6s' }} /><i style={{ left: '96%', width: 3, height: 3, animationDuration: '12s', animationDelay: '3.3s' }} />
+      </div>
       <div className="wrap hero-grid">
         <div>
           <span className="eyebrow">AC not cooling? We can usually be there today.</span>
@@ -34,7 +40,7 @@ export default function Hero() {
           </ul>
         </div>
         <div>
-          <AcUnit />
+          <AcTilt><AcUnit /></AcTilt>
           <aside className="panel" aria-labelledby="price-heading">
           <h2 id="price-heading" style={{ fontSize: '1.25rem' }}>Starting prices</h2>
           <table className="price-table">
