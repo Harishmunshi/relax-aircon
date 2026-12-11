@@ -9,11 +9,11 @@ export const contentType = 'image/png'
 export default function OpengraphImage() {
   return new ImageResponse(
     (
-      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#dcecfb', color: '#0f2238', padding: 72, fontFamily: 'sans-serif' }}>
+      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#07162b', color: '#ffffff', padding: 72, fontFamily: 'sans-serif' }}>
         <div style={{ fontSize: 36, fontWeight: 700 }}>Relax Aircon</div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div style={{ fontSize: 76, fontWeight: 700, lineHeight: 1.1 }}>AC, fridge and washing machine repair in Vadodara</div>
-          <div style={{ fontSize: 34, marginTop: 28, color: '#4b5966' }}>{`Same-day visits. Price before work. Call ${PHONE_DISPLAY}`}</div>
+          <div style={{ fontSize: 34, marginTop: 28, color: '#9fc0e2' }}>{`Same-day visits. Price before work. Call ${PHONE_DISPLAY}`}</div>
         </div>
       </div>
     ),

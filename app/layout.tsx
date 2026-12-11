@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   other: { 'google-adsense-account': 'ca-pub-8760234630692712' },
 }
 
-export const viewport: Viewport = { themeColor: '#f1f7fd', width: 'device-width', initialScale: 1 }
+export const viewport: Viewport = { themeColor: '#07162b', width: 'device-width', initialScale: 1 }
 
 const schema = {
   '@context': 'https://schema.org',

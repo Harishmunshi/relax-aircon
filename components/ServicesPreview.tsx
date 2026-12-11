@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { SERVICES, PHONE_TEL } from '@/lib/site'
+import ServiceIcon from '@/components/ServiceIcon'
 
 export default function ServicesPreview({ headingLevel = 'h2' }: { headingLevel?: 'h2' | 'h3' }) {
   const Heading = headingLevel
@@ -9,6 +10,7 @@ export default function ServicesPreview({ headingLevel = 'h2' }: { headingLevel?
         const emergency = s.id === 'emergency'
         return (
           <article key={s.id} id={s.id} className={`service${emergency ? ' service-emergency' : ''}`}>
+            <ServiceIcon id={s.id} />
             <span className="cat">{s.category}</span>
             <Heading style={{ fontSize: '1.35rem', margin: '6px 0 8px' }}>
               <Link href={s.page} style={{ color: 'inherit' }}>{s.name}</Link>
@@ -23,7 +25,7 @@ export default function ServicesPreview({ headingLevel = 'h2' }: { headingLevel?
               <a href={`tel:${PHONE_TEL}`} className="btn btn-alert">Call for emergency repair</a>
             ) : (
               <Link href={`/book?service=${encodeURIComponent(s.name)}`} className="btn btn-outline">
-                Book {s.name.toLowerCase()}
+                Book {s.name}
               </Link>
             )}
           </article>
