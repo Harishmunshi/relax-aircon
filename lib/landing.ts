@@ -31,9 +31,9 @@ export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'ac-service-vadodara',
     label: 'AC service',
-    title: 'AC Service in Vadodara at Home, From ₹350',
+    title: 'AC Service in Vadodara, Charges From ₹350',
     description:
-      'AC service at home in Vadodara from ₹350. Split, window and inverter AC cleaning and cooling check. Same-day visits. Call +91 70432 45355.',
+      'AC service charges in Vadodara from ₹350 at your home. Split, window and inverter AC cleaning and cooling check. Same-day visits. Call +91 70432 45355.',
     h1: 'AC service in Vadodara',
     intro:
       'Regular AC servicing keeps your unit cooling properly, lowers your electricity bill and stops small faults becoming expensive repairs. We service split, window and inverter ACs at your home anywhere in Vadodara, usually on the same day you call.',
@@ -92,9 +92,9 @@ export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'ac-gas-filling-vadodara',
     label: 'AC gas filling',
-    title: 'AC Gas Filling in Vadodara, From ₹2,500',
+    title: 'AC Gas Refill Price in Vadodara, From ₹2,500',
     description:
-      'AC gas filling in Vadodara from ₹2,500. Leak check and repair before refill. R22, R32 and R410A for split, window and inverter ACs.',
+      'AC gas refill price in Vadodara from ₹2,500. Leak check and repair before refill. R22, R32 and R410A for split, window and inverter ACs.',
     h1: 'AC gas filling in Vadodara',
     intro:
       'If your AC blows air but does not cool, it may be low on refrigerant gas. We check for leaks first, fix them, and then fill the correct gas for your model, so you are not paying for a refill that leaks out again.',
@@ -121,9 +121,9 @@ export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'ac-installation-vadodara',
     label: 'AC installation',
-    title: 'AC Installation in Vadodara, From ₹1,200',
+    title: 'AC Installation Charges in Vadodara, From ₹1,200',
     description:
-      'Split and window AC installation in Vadodara from ₹1,200. New AC fitting, uninstallation and shifting. All brands. Call +91 70432 45355.',
+      'AC installation charges in Vadodara from ₹1,200. Split and window AC fitting, uninstallation and shifting. All brands. Call +91 70432 45355.',
     h1: 'AC installation in Vadodara',
     intro:
       'A badly installed AC loses gas, leaks water and cools poorly from day one. We install new split and window ACs properly, and we also uninstall and reinstall ACs when you shift home or office in Vadodara.',
@@ -253,9 +253,9 @@ export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'refrigerator-repair-vadodara',
     label: 'Refrigerator repair',
-    title: 'Refrigerator Repair in Vadodara, From ₹400',
+    title: 'Fridge and Refrigerator Repair in Vadodara, ₹400+',
     description:
-      'Fridge repair at home in Vadodara from ₹400. Not cooling, compressor, thermostat, gas filling. Single and double door, all brands.',
+      'Fridge and refrigerator repair at home in Vadodara from ₹400. Not cooling, compressor, thermostat, gas filling. Single and double door, all brands.',
     h1: 'Refrigerator repair in Vadodara',
     intro:
       'A fridge that stops cooling can spoil a week of groceries overnight. We repair single door, double door and side-by-side refrigerators at your home in Vadodara, usually on the same day.',
@@ -275,9 +275,9 @@ export const LANDING_PAGES: LandingPage[] = [
   {
     slug: 'washing-machine-repair-vadodara',
     label: 'Washing machine repair',
-    title: 'Washing Machine Repair in Vadodara, ₹350+',
+    title: 'Washing Machine Repair and Service in Vadodara',
     description:
-      'Washing machine repair at home in Vadodara from ₹350. Front load and top load: not spinning, not draining, drum, motor and PCB faults.',
+      'Washing machine repair and service at home in Vadodara, price from ₹350. Front load and top load: not spinning, not draining, drum, motor and PCB faults.',
     h1: 'Washing machine repair in Vadodara',
     intro:
       'We repair fully automatic and semi automatic washing machines, front load and top load, at your home anywhere in Vadodara.',

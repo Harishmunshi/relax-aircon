@@ -14,6 +14,8 @@ export type Guide = {
   /** Slugs from lib/landing.ts */
   services: string[]
   published: string
+  /** Date of the last real content update (YYYY-MM-DD). */
+  updated?: string
 }
 
 export const GUIDES: Guide[] = [
@@ -206,6 +208,18 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
+        heading: 'Freezer is cold but the fridge section is warm',
+        paragraphs: [
+          'In frost-free fridges, cold air from the freezer is blown into the fridge section through a vent. If that vent or the evaporator fan is blocked with ice, or a damper is stuck, the freezer stays cold while the fridge section warms up. Check that food is not blocking the vents, and call a technician if frost keeps coming back.',
+        ],
+      },
+      {
+        heading: 'Fridge runs all the time but is not cold enough',
+        paragraphs: [
+          'A compressor that runs constantly with weak cooling usually points to dirty condenser coils, a worn door seal, or low refrigerant after a leak. Cleaning the coils and checking the seal are quick first steps. If it still does not cool, it needs a gas leak check and repair, not just a top-up.',
+        ],
+      },
+      {
         heading: 'When to call a technician',
         paragraphs: [
           'Call if the fridge still does not cool after the basic checks, if the compressor clicks without starting, or if there is a build-up of ice at the back. Move perishable food to another fridge or a cooler in the meantime. Our fridge repair in Vadodara starts from ₹400, and you are told the full price before any work.',
@@ -215,6 +229,7 @@ export const GUIDES: Guide[] = [
     cta: { href: '/refrigerator-repair-vadodara', label: 'Book fridge repair in Vadodara' },
     services: ['refrigerator-repair-vadodara'],
     published: '2026-10-26',
+    updated: '2026-12-16',
   },
   {
     slug: 'washing-machine-not-draining',
@@ -474,11 +489,32 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'ac-tonnage-for-bedroom',
-    title: '1 Ton vs 1.5 Ton AC for a Bedroom',
-    description: 'How to choose between a 1 ton, 1.5 ton and 2 ton AC by room size, sun exposure and floor, with a simple rule of thumb for Vadodara homes.',
-    h1: '1 ton or 1.5 ton AC: which suits your room?',
+    title: '1 Ton vs 1.5 Ton AC: Room Size Guide for Vadodara',
+    description: '1 ton vs 1.5 ton AC: room size in sq ft, cooling capacity in BTU, and which to pick for a bedroom or hall in Vadodara, with a simple rule of thumb.',
+    h1: '1 ton or 1.5 ton AC: room size and cooling capacity',
     intro: 'An AC that is too small runs flat out and never cools the room. One that is too big switches on and off too often. A good starting point is the size of the room.',
     sections: [
+      {
+        heading: 'What 1 ton and 1.5 ton mean',
+        paragraphs: [
+          'Tonnage is cooling capacity, not weight. It tells you how much heat the AC can remove from a room in an hour.',
+        ],
+        list: [
+          '1 ton: about 12,000 BTU per hour, or about 3.5 kW of cooling.',
+          '1.5 ton: about 18,000 BTU per hour, or about 5.3 kW of cooling.',
+          '2 ton: about 24,000 BTU per hour, or about 7 kW of cooling.',
+        ],
+      },
+      {
+        heading: '1 ton vs 1.5 ton: the quick difference',
+        list: [
+          '1 ton suits a small bedroom, study or cabin.',
+          '1.5 ton suits most bedrooms and small living rooms, and rooms that heat up in the afternoon.',
+          'A bigger AC costs more to buy and uses more power while it runs.',
+          'An undersized AC runs flat out and still struggles through a Vadodara summer, so do not pick too small to save money.',
+          'A 1.5 ton in a small room cools quickly but may switch on and off often. Inverter models handle this better because they slow down instead of stopping.',
+        ],
+      },
       {
         heading: 'Rule of thumb by room size',
         list: [
@@ -506,6 +542,7 @@ export const GUIDES: Guide[] = [
     cta: { href: '/ac-installation-vadodara', label: 'AC installation in Vadodara' },
     services: ['ac-installation-vadodara', 'ac-service-vadodara'],
     published: '2026-10-28',
+    updated: '2026-12-16',
   },
   {
     slug: 'fridge-water-leaking',

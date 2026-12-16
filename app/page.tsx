@@ -7,6 +7,7 @@ import PopularServices from '@/components/PopularServices'
 import TrustStrip from '@/components/TrustStrip'
 import BrandsMarquee from '@/components/BrandsMarquee'
 import ReviewsStrip from '@/components/ReviewsStrip'
+import GuideLinks from '@/components/GuideLinks'
 import WorkPhotos from '@/components/WorkPhotos'
 import { HOME_GALLERY } from '@/lib/photos'
 import { AREA_PAGES } from '@/lib/areas'
@@ -83,6 +84,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <GuideLinks />
 
       <section className="cta-band">
         <div className="wrap">

@@ -32,7 +32,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
     headline: g.h1,
     description: g.description,
     datePublished: g.published,
-    dateModified: g.published,
+    dateModified: g.updated ?? g.published,
     mainEntityOfPage: `${SITE_URL}/guides/${g.slug}`,
     author: { '@type': 'Organization', name: BUSINESS_NAME, url: SITE_URL },
     publisher: { '@id': `${SITE_URL}/#business` },

@@ -7,7 +7,7 @@ const REVEAL = [
   '.section .wrap > .eyebrow', '.section .wrap > h2', '.section .wrap > .lead', '.section .wrap > p',
   '.rating-line', '.service', '.photo', '.review', '.work-video', '.steps li', '.trust-strip li',
   '.faq details', '.two-col > div', '.contact-card', '.cta-band .wrap > *', '.footer-grid > div',
-  '.price-table', '.tag-list',
+  '.price-table', '.tag-list', '.guide-card',
 ].join(',')
 
 /** Scroll reveals, card spotlight and header state. Content stays fully visible without JavaScript. */
